@@ -1,0 +1,6 @@
+{
+  "name": "上海商帅 · 4分钟电影级纯代码概念短片",
+  "description": "《上海商帅》240秒24幕纯代码WebGL2电影级概念短片：真开源中英雕琢字体矩阵、顶视高度图阳光书桌、40,000+校友星海、6套物理GPU转场与企业级AI先进生产力商业推演。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
